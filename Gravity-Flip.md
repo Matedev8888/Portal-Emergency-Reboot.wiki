@@ -1,0 +1,1 @@
+I created an instance some time ego that I consider obsolete, so I recommend using method created by PistonMiner so credit to him (I dont know him) in the map sdk_content\maps\decompile\gravity2_d.vmf it conains of linked_portal_door and trigger gravity
